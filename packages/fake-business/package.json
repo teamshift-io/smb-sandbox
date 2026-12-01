@@ -1,6 +1,6 @@
 {
   "name": "@teamshift/fake-business",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Generate a realistic, fully fictional small business — CRM, quotes, jobs, invoices, emails, calls and an event timeline with labeled mess — for testing AI agents, integrations, demos and CRMs.",
   "keywords": [
     "synthetic data",

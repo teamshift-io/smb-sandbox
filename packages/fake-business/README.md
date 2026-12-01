@@ -170,7 +170,7 @@ Eleven general industries ship today, each with its own services, price book, ro
 | `veterinary-clinic` | Companion-animal veterinary clinic | pet owners | new-client visits, annual wellness recalls, estimates for dental and surgery |
 | `it-services` | Managed IT services provider | businesses | monthly managed-service plans, onboarding, network and migration projects, break-fix calls |
 
-The eight industries added after `0.1.0` are illustrative: they carry no Census/BLS calibration (`calibrated: true` and the company library cover the original set only) and reach npm with the next release.
+The eight industries added in `0.2.0` are illustrative: they carry no Census/BLS calibration (`calibrated: true` and the company library cover the original set only).
 
 Sizes: `small` ≈ 15 customers, `medium` ≈ 40, `large` ≈ 150, over `--months` of history (default 12) ending at `--as-of` (default `2026-09-30`).
 

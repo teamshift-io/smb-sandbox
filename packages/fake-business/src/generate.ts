@@ -8,7 +8,7 @@ import { SCHEMA_VERSION, type AnomalyKind, type Dataset, type GenerateOptions, t
 import { DAY, dayStart, parseDate } from "./time.js";
 import { World, type Flags, type Trace } from "./world.js";
 
-export const GENERATOR_VERSION = "0.1.0";
+export const GENERATOR_VERSION = "0.2.0";
 export const DEFAULT_AS_OF = "2026-09-30";
 
 export const ANOMALY_KINDS: readonly AnomalyKind[] = [
